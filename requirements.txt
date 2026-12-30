@@ -3,3 +3,5 @@ pandas
 openpyxl
 requests
 pywin32; sys_platform == "win32"
+PySide6
+pyinstaller
